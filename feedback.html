@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GreaUp</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      background-image: url(white-easter-car-with-pink-egg-copy-space.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .feedback-container {
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.829);
+      margin: 50px auto;
+      padding: 50px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color:  rgb(196, 166, 49);
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+
+    textarea {
+      height: 120px;
+    }
+
+    .submit-btn {
+      background-color:rgb(44, 43, 43);
+      color: rgb(196, 166, 49);
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 20px;
+      width: 100%;
+      font-size: 16px;
+    }
+
+    .submit-btn:hover {
+      background-color: rgba(196, 167, 49, 0.618);;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="feedback-container">
+    <h2>Feedback Form</h2>
+    <form action="#" method="post">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="rating">Rating</label>
+      <select id="rating" name="rating" required>
+        <option value="">Choose a rating</option>
+        <option value="4">Excellent </option>
+        <option value="3">Very Good </option>
+        <option value="2">Good </option>
+        <option value="1">Poor</option>
+      </select>
+
+      <label for="comments">Your Feedback</label>
+      <textarea id="comments" name="comments" placeholder="Write your feedback here..." required></textarea>
+
+      <button type="submit" class="submit-btn">Submit Feedback</button>
+    </form>
+  </div>
+
+</body>
+</html>
